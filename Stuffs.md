@@ -100,3 +100,18 @@ def book_shipment(payload: ShipmentRequest) -> ShipmentResponse:
         city=payload.destination.city,
     )
 ```
+
+```bash
+my_mcp_server/
+├── .env.example
+├── .gitignore
+├── pyproject.toml        # ya requirements.txt
+├── Dockerfile
+└── src/
+    └── my_server/
+        ├── __init__.py
+        ├── config.py     # env vars & settings
+        ├── schemas.py    # Pydantic models
+        ├── services.py   # external APIs / DB / core logic
+        └── server.py     # FastMCP setup & entry point
+```
